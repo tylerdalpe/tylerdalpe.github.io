@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tyler Dalpe | Electrical Engineering, University of Wisconsin–Madison</title>
+<meta name="description" content="Electrical engineering student at the University of Wisconsin–Madison with interests in power systems, embedded electronics, robotics, and applied research.">
+<meta name="theme-color" content="#0e0e10">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- TD monogram: the T is a bus bar with a drop line, the D is an AND gate -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="td" viewBox="0 0 72 40">
+    <path d="M2 5h26M15 5v30" fill="none" stroke="currentColor" stroke-width="6"/>
+    <path d="M33 5h9a15 15 0 0 1 0 30h-9z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="miter"/>
+    <path d="M61 20h11" fill="none" stroke="var(--mark, #e5262c)" stroke-width="6"/>
+  </symbol>
+</svg>
+
+<header class="hero" id="top">
+  <div class="bar">
+    <a class="mark" href="#top" aria-label="Tyler Dalpe, back to top"><svg><use href="#td"/></svg></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#leadership">Leadership</a>
+      <a class="nav-contact" href="#contact">Get in touch</a>
+    </nav>
+    <a class="pill pill-light" href="#contact">Get in touch</a>
+  </div>
+
+  <svg class="oneline" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="wire"><path d="M0 120H210M210 160H470V250H640M210 90H700M470 330H640"/></g>
+    <g class="bus"><path d="M210 70V180M470 230V350M640 200V350M700 70V130"/></g>
+    <g class="live"><path pathLength="1" d="M0 140H210V160H470V250H640V290H900"/></g>
+  </svg>
+
+  <div class="hero-body">
+    <div class="hero-text">
+      <h1>Tyler<br>Dalpe</h1>
+      <p>Electrical Engineering <span class="sep">|</span> <span class="school">University of Wisconsin–Madison</span></p>
+    </div>
+    <div class="portrait"><img src="images/headshot.jpg" width="1200" height="1200" alt="Portrait of Tyler Dalpe in a dark suit and tie" fetchpriority="high"></div>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="about" class="wrap about">
+  <h2>About Me</h2>
+  <div class="about-text">
+    <p class="lead">I'm an electrical engineering student at the University of Wisconsin–Madison with interests in power systems, embedded electronics, robotics, and applied research.</p>
+    <p>Through university research, internship experience, and engineering design teams, I've developed a strong foundation in hardware development, system modeling, and experimental testing. I'm also pursuing a Certificate in Business to complement my technical background with an understanding of leadership and business strategy.</p>
+    <p>I'm interested in opportunities that combine technical problem-solving, innovation, and real-world engineering applications.</p>
+    <p class="actions">
+      <a class="pill pill-dark" href="files/tyler-dalpe-resume.pdf" download>Download my resume</a>
+      <a class="link" href="https://www.linkedin.com/in/tylerdalpe">LinkedIn</a>
+    </p>
+  </div>
+  <div class="edu">
+    <img src="images/logo-uw.png" width="550" height="370" alt="University of Wisconsin–Madison" loading="lazy">
+    <dl>
+      <div><dt>Degree</dt><dd>B.S. Electrical Engineering, Certificate in Business</dd></div>
+      <div><dt>Graduating</dt><dd>May 2028</dd></div>
+      <div><dt>GPA</dt><dd>3.74 / 4.0</dd></div>
+      <div><dt>Honors</dt><dd>Dean's Honor List, Grainger Power Engineering Scholarship</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="skills" class="panel">
+  <div class="wrap">
+    <h2>Technical Skills</h2>
+    <ul class="skills">
+      <li class="feature">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h10M34 24h10M14 10v28M34 10v28M14 16h20M14 32h20"/></svg>
+        <h3>Power Systems &amp; Energy</h3>
+        <p>Transmission planning and optimal power flow in MATLAB and MATPOWER, DC-DC converters and power electronics.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 14h20v20H14zM20 14V6M28 14V6M20 42v-8M28 42v-8M14 20H6M14 28H6M42 20h-8M42 28h-8"/></svg>
+        <h3>Embedded Systems</h3>
+        <p>MSP430, Raspberry Pi, Arduino and Embedded Linux. Interrupt-driven firmware in Embedded C and Assembly, UART.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h8l3-8 6 16 6-16 6 16 3-8h8"/></svg>
+        <h3>Electronics &amp; Circuit Design</h3>
+        <p>PCB layout in Altium and circuit simulation in LTspice, covering analog, digital and power electronics.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 8h36v32H6zM11 26c4-14 9-14 13 0s9 14 13 0"/></svg>
+        <h3>Instrumentation &amp; Testing</h3>
+        <p>Oscilloscopes, soldering, circuit characterization, data acquisition, FIR filtering and signal processing.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 14 6 24l10 10M32 14l10 10-10 10M28 8l-8 32"/></svg>
+        <h3>Programming &amp; Simulation</h3>
+        <p>Python, Java, C++, SQL, HTML and MATLAB. Multithreaded data processing with real-time plotting and logging.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 40 15v18l-16 9-16-9V15zM8 15l16 9 16-9M24 24v18"/></svg>
+        <h3>CAD &amp; Rapid Prototyping</h3>
+        <p>SolidWorks modeling, 3D printing and prototype testing.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="experience" class="wrap">
+  <h2>Engineering Experience</h2>
+  <ol class="jobs">
+    <li>
+      <div class="logo text">Chu Ma Research Group</div>
+      <div>
+        <h3>Undergraduate Researcher</h3>
+        <p class="org">Wisconsin Acoustic Sensing and Functional Materials Laboratory, Madison, WI</p>
+        <ul>
+          <li>Built a water tank test setup with an acoustic transducer and MATLAB-controlled height adjustment.</li>
+          <li>Wrote an automated data collection and analysis workflow that uses machine learning to measure motion.</li>
+          <li>Keep a structured database of measurements and compare results across test conditions with SQL.</li>
+          <li>Contributing to patent development with potential uses in medical devices.</li>
+        </ul>
+      </div>
+      <p class="when">June 2026 – Present</p>
+    </li>
+    <li>
+      <div class="logo"><img src="images/logo-winlab.jpg" width="240" height="75" alt="Rutgers WINLAB, Wireless Information Network Laboratory" loading="lazy"></div>
+      <div>
+        <h3>Summer Intern</h3>
+        <p class="org">Rutgers Wireless Information Network Laboratory, New Brunswick, NJ</p>
+        <ul>
+          <li>Programmed an MSP430 to run a crop sensor on under 5 µW using hardware interrupts.</li>
+          <li>Reached 0.001 °C resolution from low-cost 10-bit ADCs with a Wheatstone bridge, amplifiers and FIR filtering.</li>
+          <li>Wrote multithreaded Python to receive UART data, log it on a Raspberry Pi and plot it live.</li>
+        </ul>
+      </div>
+      <p class="when">June – August 2025</p>
+    </li>
+    <li>
+      <div class="logo"><img src="images/logo-robotics.png" width="640" height="204" alt="Wisconsin Robotics" loading="lazy"></div>
+      <div>
+        <h3>Electrical Team, URC Logistics Coordinator</h3>
+        <p class="org">Wisconsin Robotics, Madison, WI</p>
+        <ul>
+          <li>Designed and built a buck converter to step down voltage and regulate power.</li>
+          <li>Trained and managed new members building robotic limbs and programming hand gestures.</li>
+          <li>Developed power management software and designed PCBs in Altium.</li>
+        </ul>
+      </div>
+      <p class="when">Sept 2024 – Present</p>
+    </li>
+    <li>
+      <div class="logo dark"><img src="images/logo-racing.jpg" width="620" height="230" alt="Wisconsin Racing" loading="lazy"></div>
+      <div>
+        <h3>Electrical Team Member</h3>
+        <p class="org">Wisconsin Racing (Formula SAE), Madison, WI</p>
+        <ul>
+          <li>Created a reverse voltage protection system for power and fuel monitoring.</li>
+          <li>Integrated battery systems, sensors and control electronics, with circuits mapped in LTspice.</li>
+        </ul>
+      </div>
+      <p class="when">Sept 2024 – Present</p>
+    </li>
+  </ol>
+  <h2 class="sub">Business Experience</h2>
+  <ol class="jobs">
+    <li>
+      <div class="logo text">NOTY Properties</div>
+      <div>
+        <h3>Head Bookkeeper</h3>
+        <p class="org">NOTY Properties, Chatham, NJ</p>
+        <ul>
+          <li>Kept the books for a 14-home real estate portfolio across Florida, Indiana and Arkansas.</li>
+          <li>Moved the accounting from Excel to QuickBooks Online, then documented it and trained a replacement.</li>
+        </ul>
+      </div>
+      <p class="when">June 2020 – July 2024</p>
+    </li>
+  </ol>
+</section>
+
+<section id="projects" class="projects">
+  <div class="wrap">
+    <h2>Engineering Projects</h2>
+  </div>
+
+  <article class="grid-project">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h3>Wisconsin 2036 Power Grid Planning</h3>
+          <p>Wisconsin's coal plants are retiring while data centers push demand up. Our capstone team redesigned a 21-bus model of the state's transmission network to carry 45% more load, with no new transmission lines.</p>
+          <p>We ran AC optimal power flow in MATLAB and MATPOWER, then tested winter, summer and heavier data center cases. The plan adds about $3.94 billion of new generation and storage, plus capacitors for voltage support.</p>
+          <p class="credit">With Marko Skakavac and Carlos Castro-Lopez. Instructor: Bernie Lesieutre. ECE 427, Fall 2026.</p>
+          <a class="pill pill-light" href="files/wisconsin-2036-grid-poster.pdf">View the poster (PDF)</a>
+        </div>
+        <table>
+          <caption>Original model against our 2036 winter plan</caption>
+          <thead><tr><th scope="col">Measure</th><th scope="col">Original</th><th scope="col">2036</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Load served</th><td>2,712 MW</td><td>3,942 MW</td></tr>
+            <tr><th scope="row">Line losses</th><td>2.87%</td><td>1.30%</td></tr>
+            <tr><th scope="row">Buses under voltage limit</th><td>4 of 21</td><td>0</td></tr>
+            <tr><th scope="row">Coal share</th><td>14.9%</td><td>0%</td></tr>
+            <tr><th scope="row">Import share</th><td>43.0%</td><td>22.7%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure>
+        <button class="zoom" type="button"><img src="images/grid-diagram.jpg" width="1491" height="829" alt="One-line diagram of the proposed 2036 Wisconsin grid, with new solar, wind, gas, battery and data center sites marked in red" loading="lazy"></button>
+        <figcaption>The proposed 21-bus network. Everything in red is a change we made. Select the diagram to enlarge it.</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="wrap project">
+    <div class="project-text">
+      <h3>Acoustically Actuated Robotics</h3>
+      <p>Our group uses sound waves to push and steer small robots across the surface of water. In Chu Ma's lab I build the equipment that tests them: the tank, an adjustable transducer mount and the software that records and measures how the robot moves.</p>
+      <p class="credit">With Chu Ma, Dajun Zhang and Chengling Xu.</p>
+    </div>
+    <div class="mosaic m3">
+      <figure><button class="zoom" type="button"><img src="images/acoustic-tank.jpg" width="1400" height="1050" alt="Water tank with a metal positioning arm mounted inside" loading="lazy"></button><figcaption>The water tank and positioning arm</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="images/acoustic-team.jpg" width="1117" height="1400" alt="Six members of the acoustic research group standing in the lab" loading="lazy"></button><figcaption>The research group</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="images/acoustic-transducer.jpg" width="900" height="1200" alt="Hand holding a small cylindrical acoustic transducer" loading="lazy"></button><figcaption>Acoustic transducer</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="wrap project flip">
+    <div class="project-text">
+      <h3>Plant Doctor: Ultra-Low-Power Wireless Sensing</h3>
+      <p>At WINLAB, our team built a low-power system that measures leaf temperature directly on the plant, then compared stressed and unstressed plants in real time. We also demonstrated ambient backscatter, which sends data by reflecting existing radio signals.</p>
+      <dl class="facts">
+        <div><dt>Power draw</dt><dd>under 5 µW</dd></div>
+        <div><dt>Resolution</dt><dd>0.001 °C</dd></div>
+      </dl>
+      <p class="credit">With Ryan Sukhai, Taha Touil and Rishabh Ramaswamy.</p>
+    </div>
+    <div class="mosaic m3">
+      <figure><button class="zoom" type="button"><img src="images/plant-setup.jpg" width="1600" height="1200" alt="Two plants in clear enclosures wired to circuit boards on a lab bench" loading="lazy"></button><figcaption>Two-plant experiment on the bench</figcaption></figure>
+      <figure><button class="zoom" type="button"><img src="images/plant-thermistor.jpg" width="1200" height="901" alt="Tiny blue thermistor attached to a green leaf" loading="lazy"></button><figcaption>Thermistor on a leaf</figcaption></figure>
+      <figure><button class="zoom" type="button"><img class="contain" src="images/plant-system.jpg" width="1400" height="778" alt="Hand-drawn schematic: thermistor bridges feed amplifiers, an MSP430 and a Raspberry Pi" loading="lazy"></button><figcaption>Sensor to Raspberry Pi</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="wrap battery">
+    <div>
+      <h3>Lithium-Ion Battery Health &amp; Diagnostics</h3>
+      <p>Cordless tool batteries show their charge level but not their long-term condition. This research plan proposes estimating state of health from voltage, current, temperature, resistance and usage data, then reporting it through a simple three-level indicator.</p>
+      <p class="credit">Individual research proposal, Fall 2026.</p>
+    </div>
+    <div class="flow">
+      <ol>
+        <li><b>Measure</b> voltage, current, temperature, resistance and usage</li>
+        <li><b>Normalize</b> for how hard the tool is working</li>
+        <li><b>Estimate</b> state of health and check the trend</li>
+      </ol>
+      <ul aria-label="What the user sees">
+        <li class="good">Good</li><li class="aging">Aging</li><li class="soon">Replace soon</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section id="leadership" class="panel">
+  <div class="wrap">
+    <h2>Leadership &amp; Involvement</h2>
+    <div class="teams">
+      <article>
+        <button class="zoom" type="button"><img src="images/robotics-rover.jpg" width="1600" height="1067" alt="Wisconsin Robotics rover with red wheels on rocky ground" loading="lazy"></button>
+        <h3>Wisconsin Robotics – Electrical Systems</h3>
+        <p>I work on the electrical team, coordinate logistics for the University Rover Challenge and have showcased our robotic limbs at the Milwaukee Maker Faire.</p>
+        <p class="credit">Photo: Wisconsin Robotics</p>
+      </article>
+      <article>
+        <button class="zoom" type="button"><img src="images/racing-car.jpg" width="1400" height="933" alt="Black Wisconsin Racing formula car number 203 passing orange cones on track" loading="lazy"></button>
+        <h3>Formula SAE – Electrical Engineering</h3>
+        <p>I work on Wisconsin Racing's electrical team, covering circuit simulation, reverse voltage protection, and battery and sensor integration.</p>
+        <p class="credit">Photo: Wisconsin Racing</p>
+      </article>
+    </div>
+    <ul class="roles">
+      <li><b>National Society of Leadership and Success</b><span>Chapter President</span></li>
+      <li><b>Phi Delta Theta</b><span>Bylaws Chair</span></li>
+      <li><b>Kappa Eta Kappa</b><span>Social Chair</span></li>
+      <li><b>UW–Madison Cheese Club</b><span>Member</span></li>
+    </ul>
+    <p class="off">Interests: ice hockey, flag football, skiing, tennis, video games and fantasy football.</p>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact" class="contact">
+  <div class="wrap">
+    <h2>Get in Touch</h2>
+    <p class="contact-lead">Open to engineering internships, research opportunities, and professional connections.</p>
+    <p class="actions">
+      <a class="pill pill-light" href="mailto:tydalpe@gmail.com">tydalpe@gmail.com</a>
+      <a class="link" href="https://www.linkedin.com/in/tylerdalpe">LinkedIn</a>
+      <a class="link" href="files/tyler-dalpe-resume.pdf" download>Resume</a>
+    </p>
+  </div>
+  <p class="giant" aria-hidden="true">Tyler Dalpe</p>
+  <p class="fine wrap">© 2026 Tyler Dalpe. Personal website. Logos belong to their owners and do not imply endorsement.</p>
+</footer>
+
+<dialog class="viewer" aria-label="Enlarged image">
+  <form method="dialog"><button class="pill pill-light">Close</button></form>
+  <img alt="">
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
